@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Search } from 'lucide-react';
 import CarCard from './CarCard';
 
@@ -13,6 +13,7 @@ const MOCK_CARS = [
     year: 2026,
     color1: '#EF4444',
     color2: '#991B1B',
+    imageUrl: 'https://loremflickr.com/600/400/car,toyota,fortuner/all',
     specs: {
       transmission: 'Automatic',
       fuel: 'Diesel',
@@ -30,6 +31,7 @@ const MOCK_CARS = [
     year: 2026,
     color1: '#3B82F6',
     color2: '#1D4ED8',
+    imageUrl: 'https://loremflickr.com/600/400/car,mitsubishi,montero/all',
     specs: {
       transmission: 'Automatic',
       fuel: 'Diesel',
@@ -47,6 +49,7 @@ const MOCK_CARS = [
     year: 2025,
     color1: '#10B981',
     color2: '#065F46',
+    imageUrl: 'https://loremflickr.com/600/400/car,honda,civic/all',
     specs: {
       transmission: 'CVT Auto',
       fuel: 'Gasoline',
@@ -59,11 +62,12 @@ const MOCK_CARS = [
     make: 'Toyota',
     model: 'Wigo 1.0 G AT',
     trim: 'Superb fuel efficiency economy urban hatchback',
-    price: 7290000 / 10, // ₱729,000
+    price: 729000,
     condition: 'New',
     year: 2026,
     color1: '#F59E0B',
     color2: '#D97706',
+    imageUrl: 'https://loremflickr.com/600/400/car,toyota,wigo/all',
     specs: {
       transmission: 'Automatic',
       fuel: 'Gasoline',
@@ -81,6 +85,7 @@ const MOCK_CARS = [
     year: 2026,
     color1: '#8B5CF6',
     color2: '#5B21B6',
+    imageUrl: 'https://loremflickr.com/600/400/car,hyundai,staria/all',
     specs: {
       transmission: 'Automatic',
       fuel: 'Diesel',
@@ -98,11 +103,84 @@ const MOCK_CARS = [
     year: 2024,
     color1: '#EC4899',
     color2: '#BE185D',
+    imageUrl: 'https://loremflickr.com/600/400/car,ford,mustang/all',
     specs: {
       transmission: '10-Speed AT',
       fuel: 'Gasoline',
       engine: '5.0L Coyote V8',
       warranty: 'Performance Checked'
+    }
+  },
+  {
+    id: 'nissan-navara-2025',
+    make: 'Nissan',
+    model: 'Navara PRO-4X 4x4 AT',
+    trim: 'Tough and smart pickup truck',
+    price: 1850000,
+    condition: 'New',
+    year: 2025,
+    color1: '#4B5563',
+    color2: '#1F2937',
+    imageUrl: 'https://loremflickr.com/600/400/car,nissan,navara/all',
+    specs: {
+      transmission: 'Automatic',
+      fuel: 'Diesel',
+      engine: '2.5L Turbo',
+      warranty: '5 Year Warranty'
+    }
+  },
+  {
+    id: 'honda-crv-2024',
+    make: 'Honda',
+    model: 'CR-V 1.5 V Turbo CVT',
+    trim: 'Spacious and comfortable family SUV',
+    price: 2150000,
+    condition: 'Used',
+    year: 2024,
+    color1: '#6B7280',
+    color2: '#374151',
+    imageUrl: 'https://loremflickr.com/600/400/car,honda,crv/all',
+    specs: {
+      transmission: 'CVT Auto',
+      fuel: 'Gasoline',
+      engine: '1.5L VTEC Turbo',
+      warranty: 'Dealer Inspected'
+    }
+  },
+  {
+    id: 'suzuki-ertiga-2026',
+    make: 'Suzuki',
+    model: 'Ertiga Hybrid GLX AT',
+    trim: 'Efficient and practical 7-seater MPV',
+    price: 1150000,
+    condition: 'New',
+    year: 2026,
+    color1: '#A1A1AA',
+    color2: '#52525B',
+    imageUrl: 'https://loremflickr.com/600/400/car,suzuki,ertiga/all',
+    specs: {
+      transmission: 'Automatic',
+      fuel: 'Hybrid',
+      engine: '1.5L Hybrid',
+      warranty: '3 Year Warranty'
+    }
+  },
+  {
+    id: 'kia-stonic-2025',
+    make: 'Kia',
+    model: 'Stonic EX AT',
+    trim: 'Stylish and compact crossover',
+    price: 990000,
+    condition: 'New',
+    year: 2025,
+    color1: '#EAB308',
+    color2: '#A16207',
+    imageUrl: 'https://loremflickr.com/600/400/car,kia,stonic/all',
+    specs: {
+      transmission: 'Automatic',
+      fuel: 'Gasoline',
+      engine: '1.4L Engine',
+      warranty: '5 Year Warranty'
     }
   }
 ];

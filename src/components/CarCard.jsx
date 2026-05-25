@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { Fuel, Gauge, Settings, Shield } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
@@ -19,7 +19,7 @@ const CarCard = ({ car }) => {
       {/* Visual Vehicle Graphic Header */}
       <div style={{
         height: '180px',
-        background: `linear-gradient(135deg, ${car.color1 || '#1F2937'} 0%, ${car.color2 || '#111827'} 100%)`,
+        background: car.imageUrl ? `url(${car.imageUrl}) center/cover no-repeat` : `linear-gradient(135deg, ${car.color1 || '#1F2937'} 0%, ${car.color2 || '#111827'} 100%)`,
         position: 'relative',
         display: 'flex',
         alignItems: 'center',
@@ -29,15 +29,17 @@ const CarCard = ({ car }) => {
         {/* Condition Tag */}
         <span 
           className={`badge-condition ${car.condition === 'New' ? 'badge-brand-new' : 'badge-used'}`}
-          style={{ position: 'absolute', top: '12px', left: '12px' }}
+          style={{ position: 'absolute', top: '12px', left: '12px', zIndex: 1 }}
         >
           {car.condition === 'New' ? 'Brand New' : 'Pre-Owned'}
         </span>
 
-        {/* Abstract Abstract Car silhouette / SVG icon */}
-        <div style={{ opacity: 0.25, transform: 'scale(1.8)' }}>
-          <Shield size={64} color="var(--text-main)" />
-        </div>
+        {/* Abstract Abstract Car silhouette / SVG icon - Only show if no image */}
+        {!car.imageUrl && (
+          <div style={{ opacity: 0.25, transform: 'scale(1.8)' }}>
+            <Shield size={64} color="var(--text-main)" />
+          </div>
+        )}
 
         {/* Visual Title in graphic */}
         <div style={{
@@ -49,7 +51,8 @@ const CarCard = ({ car }) => {
           borderRadius: '4px',
           fontSize: '0.8rem',
           fontWeight: '600',
-          backdropFilter: 'blur(4px)'
+          backdropFilter: 'blur(4px)',
+          zIndex: 1
         }}>
           {car.year} Model
         </div>
