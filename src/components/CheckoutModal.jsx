@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { X, CheckCircle, AlertTriangle, Loader, ShieldAlert } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 

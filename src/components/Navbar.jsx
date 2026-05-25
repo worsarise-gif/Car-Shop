@@ -1,4 +1,4 @@
-import React from 'react';
+
 import { ShoppingBag, Car } from 'lucide-react';
 import { useCart } from '../context/CartContext';
 
