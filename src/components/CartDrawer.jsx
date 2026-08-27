@@ -132,36 +132,14 @@ const CartDrawer = ({ isOpen, onClose, onCheckoutToggle }) => {
                     <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
                       <button 
                         onClick={() => updateQuantity(item.id, -1)}
-                        style={{
-                          width: '24px',
-                          height: '24px',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          borderRadius: '4px',
-                          border: '1px solid var(--border-color)',
-                          backgroundColor: 'var(--bg-main)',
-                          color: 'var(--text-main)',
-                          cursor: 'pointer'
-                        }}
+                        className="qty-btn"
                       >
                         <Minus size={12} />
                       </button>
                       <span style={{ fontSize: '0.9rem', fontWeight: '600' }}>{item.quantity}</span>
                       <button 
                         onClick={() => updateQuantity(item.id, 1)}
-                        style={{
-                          width: '24px',
-                          height: '24px',
-                          display: 'flex',
-                          alignItems: 'center',
-                          justifyContent: 'center',
-                          borderRadius: '4px',
-                          border: '1px solid var(--border-color)',
-                          backgroundColor: 'var(--bg-main)',
-                          color: 'var(--text-main)',
-                          cursor: 'pointer'
-                        }}
+                        className="qty-btn"
                       >
                         <Plus size={12} />
                       </button>
@@ -177,16 +155,7 @@ const CartDrawer = ({ isOpen, onClose, onCheckoutToggle }) => {
                 {/* Remove */}
                 <button 
                   onClick={() => removeFromCart(item.id)}
-                  style={{
-                    background: 'transparent',
-                    border: 'none',
-                    color: 'var(--text-muted)',
-                    cursor: 'pointer',
-                    padding: '0.25rem',
-                    transition: 'var(--transition-smooth)'
-                  }}
-                  onMouseOver={(e) => e.currentTarget.style.color = 'var(--accent-color)'}
-                  onMouseOut={(e) => e.currentTarget.style.color = 'var(--text-muted)'}
+                  className="cart-remove-btn"
                 >
                   <Trash2 size={16} />
                 </button>
