@@ -285,8 +285,8 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
 
               {/* Personal Details */}
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem' }}>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                  <label htmlFor="name" style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-muted)' }}>
+                <div className="control-group">
+                  <label htmlFor="name" className="control-label">
                     Full Name <span style={{ color: 'var(--accent-color)' }}>*</span>
                   </label>
                   <input
@@ -298,21 +298,12 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                     value={formData.name}
                     onChange={handleChange}
                     placeholder="Juan Dela Cruz"
-                    style={{
-                      backgroundColor: 'var(--bg-main)',
-                      border: '1px solid var(--border-color)',
-                      borderRadius: '8px',
-                      padding: '0.75rem 1rem',
-                      color: 'var(--text-main)',
-                      fontFamily: 'var(--font-sans)',
-                      fontSize: '0.95rem',
-                      outline: 'none'
-                    }}
+                    className="form-input"
                   />
                 </div>
 
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                  <label htmlFor="email" style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-muted)' }}>
+                <div className="control-group">
+                  <label htmlFor="email" className="control-label">
                     Email Address <span style={{ color: 'var(--accent-color)' }}>*</span>
                   </label>
                   <input
@@ -324,22 +315,13 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                     value={formData.email}
                     onChange={handleChange}
                     placeholder="juan@example.com"
-                    style={{
-                      backgroundColor: 'var(--bg-main)',
-                      border: '1px solid var(--border-color)',
-                      borderRadius: '8px',
-                      padding: '0.75rem 1rem',
-                      color: 'var(--text-main)',
-                      fontFamily: 'var(--font-sans)',
-                      fontSize: '0.95rem',
-                      outline: 'none'
-                    }}
+                    className="form-input"
                   />
                 </div>
               </div>
 
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                <label htmlFor="phone" style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-muted)' }}>
+              <div className="control-group">
+                <label htmlFor="phone" className="control-label">
                   Phone Number
                 </label>
                 <input
@@ -350,17 +332,7 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                   value={formData.phone}
                   onChange={handleChange}
                   placeholder="+63 917 123 4567"
-                  style={{
-                    width: '100%',
-                    backgroundColor: 'var(--bg-main)',
-                    border: '1px solid var(--border-color)',
-                    borderRadius: '8px',
-                    padding: '0.75rem 1rem',
-                    color: 'var(--text-main)',
-                    fontFamily: 'var(--font-sans)',
-                    fontSize: '0.95rem',
-                    outline: 'none'
-                  }}
+                  className="form-input"
                 />
               </div>
 
@@ -372,8 +344,8 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                 gridTemplateColumns: '1fr 1fr',
                 gap: '1rem'
               }}>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                  <label htmlFor="authority" style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-muted)' }}>
+                <div className="control-group">
+                  <label htmlFor="authority" className="control-label">
                     Buying Authority
                   </label>
                   <select
@@ -382,25 +354,15 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                     disabled={status === 'loading'}
                     value={formData.authority}
                     onChange={handleChange}
-                    style={{
-                      backgroundColor: 'var(--bg-main)',
-                      border: '1px solid var(--border-color)',
-                      borderRadius: '8px',
-                      padding: '0.75rem 1rem',
-                      color: 'var(--text-main)',
-                      fontFamily: 'var(--font-sans)',
-                      fontSize: '0.95rem',
-                      outline: 'none',
-                      cursor: 'pointer'
-                    }}
+                    className="form-select"
                   >
                     <option value="direct">Direct Buyer (Self)</option>
                     <option value="rep">Representative / Broker</option>
                   </select>
                 </div>
 
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                  <label htmlFor="timeline" style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-muted)' }}>
+                <div className="control-group">
+                  <label htmlFor="timeline" className="control-label">
                     Purchase Timeframe
                   </label>
                   <select
@@ -409,17 +371,7 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                     disabled={status === 'loading'}
                     value={formData.timeline}
                     onChange={handleChange}
-                    style={{
-                      backgroundColor: 'var(--bg-main)',
-                      border: '1px solid var(--border-color)',
-                      borderRadius: '8px',
-                      padding: '0.75rem 1rem',
-                      color: 'var(--text-main)',
-                      fontFamily: 'var(--font-sans)',
-                      fontSize: '0.95rem',
-                      outline: 'none',
-                      cursor: 'pointer'
-                    }}
+                    className="form-select"
                   >
                     <option value="immediate">Immediate (Within 48h)</option>
                     <option value="month">Within this month</option>
@@ -429,8 +381,8 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
               </div>
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '1rem', alignItems: 'center' }}>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                  <label htmlFor="paymentMode" style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-muted)' }}>
+                <div className="control-group">
+                  <label htmlFor="paymentMode" className="control-label">
                     Preferred Payment Mode
                   </label>
                   <select
@@ -439,17 +391,7 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                     disabled={status === 'loading'}
                     value={formData.paymentMode}
                     onChange={handleChange}
-                    style={{
-                      backgroundColor: 'var(--bg-main)',
-                      border: '1px solid var(--border-color)',
-                      borderRadius: '8px',
-                      padding: '0.75rem 1rem',
-                      color: 'var(--text-main)',
-                      fontFamily: 'var(--font-sans)',
-                      fontSize: '0.95rem',
-                      outline: 'none',
-                      cursor: 'pointer'
-                    }}
+                    className="form-select"
                   >
                     <option value="cash">Cash / Downpayment Ready</option>
                     <option value="finance">Bank Financing / Loan</option>
@@ -464,8 +406,8 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                 </div>
               </div>
 
-              <div style={{ display: 'flex', flexDirection: 'column', gap: '0.35rem' }}>
-                <label htmlFor="customMessage" style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-muted)' }}>
+              <div className="control-group">
+                <label htmlFor="customMessage" className="control-label">
                   Questions or Custom Comments
                 </label>
                 <textarea
@@ -476,17 +418,8 @@ Payment Mode: ${paymentModeLabels[formData.paymentMode]}
                   onChange={handleChange}
                   placeholder="Request a specific delivery date, coordinate test drives, or ask about additional accessories..."
                   rows={3}
-                  style={{
-                    backgroundColor: 'var(--bg-main)',
-                    border: '1px solid var(--border-color)',
-                    borderRadius: '8px',
-                    padding: '0.75rem 1rem',
-                    color: 'var(--text-main)',
-                    fontFamily: 'var(--font-sans)',
-                    fontSize: '0.95rem',
-                    outline: 'none',
-                    resize: 'none'
-                  }}
+                  className="form-input"
+                  style={{ resize: "vertical", minHeight: "100px" }}
                 />
               </div>
 

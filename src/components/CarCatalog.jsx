@@ -250,39 +250,17 @@ const CarCatalog = () => {
               placeholder="Search by make, model, or keywords..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              style={{
-                width: '100%',
-                backgroundColor: 'var(--bg-main)',
-                border: '1px solid var(--border-color)',
-                borderRadius: '8px',
-                padding: '0.75rem 1rem 0.75rem 2.5rem',
-                color: 'var(--text-main)',
-                fontFamily: 'var(--font-sans)',
-                fontSize: '0.95rem',
-                outline: 'none',
-                transition: 'var(--transition-smooth)'
-              }}
-              onFocus={(e) => e.target.style.borderColor = 'var(--text-muted)'}
-              onBlur={(e) => e.target.style.borderColor = 'var(--border-color)'}
+              className="form-input"
+              style={{ paddingLeft: "2.5rem" }}
             />
           </div>
 
           {/* Condition Selector */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+          <div className="control-group">
             <select
               value={condition}
               onChange={(e) => setCondition(e.target.value)}
-              style={{
-                backgroundColor: 'var(--bg-main)',
-                border: '1px solid var(--border-color)',
-                borderRadius: '8px',
-                padding: '0.75rem 1.5rem',
-                color: 'var(--text-main)',
-                fontFamily: 'var(--font-sans)',
-                fontSize: '0.95rem',
-                outline: 'none',
-                cursor: 'pointer'
-              }}
+              className="form-select"
             >
               <option value="All">All Conditions</option>
               <option value="New">Brand New</option>
@@ -291,21 +269,11 @@ const CarCatalog = () => {
           </div>
 
           {/* Price Selector */}
-          <div style={{ display: 'flex', flexDirection: 'column', gap: '0.25rem' }}>
+          <div className="control-group">
             <select
               value={priceTier}
               onChange={(e) => setPriceTier(e.target.value)}
-              style={{
-                backgroundColor: 'var(--bg-main)',
-                border: '1px solid var(--border-color)',
-                borderRadius: '8px',
-                padding: '0.75rem 1.5rem',
-                color: 'var(--text-main)',
-                fontFamily: 'var(--font-sans)',
-                fontSize: '0.95rem',
-                outline: 'none',
-                cursor: 'pointer'
-              }}
+              className="form-select"
             >
               <option value="All">All Prices</option>
               <option value="Economy">Economy (Under ₱1.0M)</option>
